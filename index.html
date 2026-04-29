@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ROADSLIGHT CAR, location de voiture sans chauffeur a Marrakech. Reservation rapide, flotte moderne et service professionnel.">
+    <title>ROADSLIGHT CAR | Location de voiture a Marrakech</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="ROADSLIGHT CAR accueil">
+        <span class="brand-mark">R</span>
+        <span>
+          <strong>ROADSLIGHT CAR</strong>
+          <small>Marrakech</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#flotte">Flotte</a>
+        <a href="#services">Services</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-action" href="tel:+212000000000">Appeler</a>
+    </header>
+
+    <main id="accueil">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" role="img" aria-label="Voiture premium sur une route de Marrakech"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Location de voiture sans chauffeur</p>
+          <h1 id="hero-title">ROADSLIGHT CAR</h1>
+          <p class="hero-copy">Votre agence de location a Marrakech pour les voyages d'affaires, les sejours touristiques et les deplacements quotidiens.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#reservation">Reserver maintenant</a>
+            <a class="button secondary" href="#flotte">Voir les voitures</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-book" aria-label="Recherche rapide">
+        <form class="quick-book-form">
+          <label>
+            <span>Depart</span>
+            <input type="date" name="pickup-date">
+          </label>
+          <label>
+            <span>Retour</span>
+            <input type="date" name="return-date">
+          </label>
+          <label>
+            <span>Categorie</span>
+            <select name="category">
+              <option>Economique</option>
+              <option>SUV</option>
+              <option>Berline</option>
+              <option>Premium</option>
+            </select>
+          </label>
+          <button type="button" data-scroll-target="#reservation">Verifier</button>
+        </form>
+      </section>
+
+      <section class="section" id="flotte" aria-labelledby="fleet-title">
+        <div class="section-heading">
+          <p class="eyebrow">Notre flotte</p>
+          <h2 id="fleet-title">Des voitures pretes pour Marrakech et au-dela</h2>
+        </div>
+        <div class="fleet-grid">
+          <article class="car-card">
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80" alt="Citadine economique blanche">
+            <div class="car-card-body">
+              <span class="tag">Economique</span>
+              <h3>Dacia Logan ou similaire</h3>
+              <p>Climatisation, faible consommation, ideale pour la ville.</p>
+              <div class="car-meta">
+                <span>5 places</span>
+                <span>Manuelle</span>
+                <span>Essence</span>
+              </div>
+            </div>
+          </article>
+          <article class="car-card">
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80" alt="SUV noir sur route">
+            <div class="car-card-body">
+              <span class="tag">SUV</span>
+              <h3>Hyundai Tucson ou similaire</h3>
+              <p>Confort, coffre spacieux et conduite stable pour les longs trajets.</p>
+              <div class="car-meta">
+                <span>5 places</span>
+                <span>Auto</span>
+                <span>Diesel</span>
+              </div>
+            </div>
+          </article>
+          <article class="car-card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="Berline premium rouge">
+            <div class="car-card-body">
+              <span class="tag">Premium</span>
+              <h3>Mercedes Classe C ou similaire</h3>
+              <p>Presentation elegante pour rendez-vous professionnels et evenements.</p>
+              <div class="car-meta">
+                <span>5 places</span>
+                <span>Auto</span>
+                <span>Premium</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="service-band" id="services" aria-labelledby="services-title">
+        <div>
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">Une location claire, rapide et professionnelle</h2>
+        </div>
+        <div class="service-grid">
+          <article>
+            <h3>Reservation flexible</h3>
+            <p>Location courte ou longue duree avec prise en charge adaptee a votre planning.</p>
+          </article>
+          <article>
+            <h3>Livraison a Marrakech</h3>
+            <p>Depart depuis l'agence, hotel, residence ou aeroport selon disponibilite.</p>
+          </article>
+          <article>
+            <h3>Assistance client</h3>
+            <p>Equipe disponible pour vous accompagner avant et pendant la location.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-section" id="reservation" aria-labelledby="booking-title">
+        <div class="booking-copy">
+          <p class="eyebrow">Reservation</p>
+          <h2 id="booking-title">Demandez votre voiture</h2>
+          <p>Remplissez le formulaire et l'equipe ROADSLIGHT CAR vous recontacte pour confirmer la disponibilite, le tarif et les documents necessaires.</p>
+          <ul class="check-list">
+            <li>Location sans chauffeur</li>
+            <li>Contrat professionnel</li>
+            <li>Vehicules entretenus regulierement</li>
+          </ul>
+        </div>
+        <form class="booking-form" id="booking-form">
+          <label>
+            <span>Nom complet</span>
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>
+            <span>Telephone</span>
+            <input type="tel" name="phone" autocomplete="tel" required>
+          </label>
+          <label>
+            <span>Type de voiture</span>
+            <select name="car-type" required>
+              <option value="">Choisir une categorie</option>
+              <option>Economique</option>
+              <option>SUV</option>
+              <option>Berline</option>
+              <option>Premium</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>
+              <span>Date depart</span>
+              <input type="date" name="pickup" required>
+            </label>
+            <label>
+              <span>Date retour</span>
+              <input type="date" name="return" required>
+            </label>
+          </div>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Lieu de livraison, heure souhaitee, modele prefere..."></textarea>
+          </label>
+          <button class="button primary full" type="submit">Envoyer la demande</button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="company-section" aria-labelledby="company-title">
+        <div class="section-heading">
+          <p class="eyebrow">Informations legales</p>
+          <h2 id="company-title">ROADSLIGHT CAR SARL AU</h2>
+        </div>
+        <dl class="company-grid">
+          <div>
+            <dt>DUNS Number</dt>
+            <dd>354086917</dd>
+          </div>
+          <div>
+            <dt>RC</dt>
+            <dd>71815 - Tribunal de Marrakech</dd>
+          </div>
+          <div>
+            <dt>ICE</dt>
+            <dd>000341120000007</dd>
+          </div>
+          <div>
+            <dt>Capital</dt>
+            <dd>1 500 000 DHS</dd>
+          </div>
+          <div>
+            <dt>Forme juridique</dt>
+            <dd>Societe a Responsabilite Limitee a Associe Unique</dd>
+          </div>
+          <div>
+            <dt>Activite</dt>
+            <dd>Location de voiture sans chauffeur</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Agence a Residence Saada, Marrakech</h2>
+          <p>Residence Saada Local N 12, Marrakech, 40000, Maroc</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="tel:+212000000000">Appeler l'agence</a>
+          <a class="button secondary" href="mailto:contact@roadslightcar.com">Envoyer un email</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> ROADSLIGHT CAR. Tous droits reserves.</p>
+      <a href="#accueil">Retour en haut</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
